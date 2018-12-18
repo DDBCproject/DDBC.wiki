@@ -7,7 +7,7 @@ Review of DDBC development process and preparation of materials for exhibition
 DDBC is researching the raw material of the Bitcoin Blockchain transaction records.
 
 status ; 
-MFTM has been installed and is running successfully at http://mftm.ddbc.io/front-end - All the services and systems run on a donated server 46.30.15.248
+MFTM has been installed and is running successfully at https://mftm.ddbc.io/mftm-frontend/ - All the services and systems run on a donated server 46.30.15.248
 
 Block.sci has also been installed and initial test run of templates successful!
 
