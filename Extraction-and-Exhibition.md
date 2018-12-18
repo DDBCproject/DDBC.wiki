@@ -14,6 +14,7 @@ Block.sci has also been installed and initial test run of templates successful!
 the current purple interface should be refactored to display a set of lists presenting transaction data
 
 a report for each transaction
+
 in out script op op op
 a carousel slider to switch between mime types?
 
