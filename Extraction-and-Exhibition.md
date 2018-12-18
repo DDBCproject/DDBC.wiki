@@ -11,7 +11,7 @@ MFTM has been installed and is running successfully at [[https://46.30.12.248:89
 
 The current purple interface will be refactored to display a set of lists presenting transaction data recovered from the live block scraping process. We will show an expanded report for each transaction listing the input and output blocks, script and OP returns.
 
-## in out script op op op
+in | out | script | op | op | op
 
 view one; display the schema of the underlying database 
 view two; display set of key data mime types | plus transaction reference
