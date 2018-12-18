@@ -4,12 +4,12 @@ Dermot Alexei James
 Agenda 
 Review of DDBC development process and preparation of materials for exhibition
 
-The raw material of our research is the Bitcoin Blockchain transaction records which we 
+DDBC is researching the raw material of the Bitcoin Blockchain transaction records.
 
 status ; 
 MFTM has been installed and is running successfully at http://mftm.ddbc.io/front-end - All the services and systems run on a donated server 46.30.15.248
 
-Block.sci has also been installed and initial run.
+Block.sci has also been installed and initial test run of templates successful!
 
 the current purple interface should be refactored to display a set of lists presenting transaction data
 
@@ -26,6 +26,15 @@ This will also help identify multi transaction media and other patterns of
 
 some of the records in MFTM have been marked nffw - not fit for work. However we are not abiding by their classifications so will include everything discovered but provide classification tags 
 
-Block.sci 
+Actions; refactoring of mftm to ddbc - https://serverfault.com/questions/70939/how-to-replace-a-text-string-in-multiple-files-in-linux 
 
-Crypto Grafitti
+activation of public IP access to our ddbc mftm - 
+
+Block.sci - we looked over the jupyter notebook examples and executed test processes. Dermot will pick up on this process and create a series of test scripts to prepare for integration of successful scripts into a simple interface prototype.
+
+Crypto Graffitti - https://www.cryptograffiti.info/ https://github.com/1Hyena/cryptograffiti
+incorporating api to display the graffitti on the totem.
+
+offer graffitti token to visitors so they can make a mark. 
+
+
