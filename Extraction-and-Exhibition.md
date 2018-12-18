@@ -1,4 +1,4 @@
-Meeting at MDR 18 Dec 2018
+Meeting at (MDR)[[http://maydayrooms.org]] 18 Dec 2018
 Dermot Finn, Alexei Blinov, James Stevens
 
 Agenda 
