@@ -2,6 +2,8 @@
 Doomsday Blockchain 
 A Collusion commission for exhibition spring 2019
 
+<your blog URL>/ghost/
+
 DDBC are researching media materials lodged in the Bitcoin Blockchain to re-present in a gallery context. 
 
 This requires some refactoring of existing code and development of techniques into a production platform to demonstrate, educate and challenge preconceptions about blockchain technologies. 
