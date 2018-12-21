@@ -2,8 +2,6 @@
 
 A Collusion commission for exhibition spring 2019
 
-[I'm an inline-style link with title](https://www.google.com "Google's Homepage")
-
 DDBC are researching media materials lodged in the Bitcoin Blockchain to re-present in a gallery context. 
 
 This requires some refactoring of existing code and development of techniques into a production platform to demonstrate, educate and challenge preconceptions about blockchain technologies. 
