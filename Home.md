@@ -6,6 +6,6 @@ DDBC are researching media materials lodged in the Bitcoin Blockchain to re-pres
 
 Our notes and developed code are available here on Github and the research project presented at [[http://ddbc.io]]
 
-We have begun the process of communicating our working process and welcome your comments and contribution. Find us socialising on [Twitter](https://twitter.com/doomchained "Doomchained"), or contact us by [email](info@ddbc.io)
+We have begun the process of communicating our working process and welcome your comments and contribution. Find us socialising on [Twitter](https://twitter.com/doomchained "Doomchained"), or contact us by email[info@ddbc.io]
 
 Press inquiries, please contact Clare Green, Collusion Project Manager (Comms) via email: [clare@collusion.org.uk] or by phone on 01223 403345
