@@ -6,14 +6,9 @@ Review of DDBC development process and preparation of materials for exhibition
 
 DDBC is researching the raw archeological material of the Bitcoin Blockchain transaction records.
 
-status ; 
-Our fork of MFTM aka [Messages From The Mines](https://messagesfromthemines.brangerbriz.com/ "MFTM") has now been installed and is running successfully at [[https://46.30.12.248:8989/mftm-frontend/]] - 
+In May 2018, MFTM aka [Messages From The Mines](https://messagesfromthemines.brangerbriz.com/ "MFTM") was published by Branger Briz. We forked their Git repository and have have installed and activated a version on our development server which we are refactoring to display a set of lists, presenting transaction messages recovered from the live block scraping process. We will publish an expanded report for each transaction listing the input and output blocks, script and OP returns as they were originally published.
 
-All the services and systems run on a server sponsored by EX Networks Limited. host mftm.ddbc.io on 46.30.12.248
-
-The current purple interface will be refactored to display a set of lists presenting transaction data recovered from the live block scraping process. We will show an expanded report for each transaction listing the input and output blocks, script and OP returns.
-
- in | out | script | op | op | op 
+ `in | out | script | op | op | op `
 
 view one; display the schema of the underlying database 
 view two; display set of key data mime types | plus transaction reference
