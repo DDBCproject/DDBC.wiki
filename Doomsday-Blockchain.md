@@ -5,7 +5,7 @@ Index
 * Research and Development
 * [Excavation-and-Archeology](https://github.com/DDBCproject/DDBC/wiki/Excavation-and-Archeology)
 * Commissions
-* Sponsorships
+* [Sponsorships](https://github.com/DDBCproject/DDBC/wiki/Sponsorships)
 * Exhibitions
 
 Contacts
