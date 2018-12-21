@@ -3,7 +3,7 @@ Index
 * Introductions
 * Proposals
 * Research and Development
-* [Extraction and Exhibition](https://github.com/DDBCproject/DDBC/wiki/Extraction-and-Exhibition)
+** [Excavation-and-Archeology](https://github.com/DDBCproject/DDBC/wiki/Excavation-and-Archeology)
 * Commissions
 * Sponsorships
 * Exhibitions
