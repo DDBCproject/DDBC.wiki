@@ -1,13 +1,15 @@
-Meeting at MDR [[http://maydayrooms.org]] 18 Dec 2018
+18 Dec 2018 Meeting at MDR [[http://maydayrooms.org]] 
 Dermot Finn, Alexei Blinov, James Stevens
 
-Agenda 
+**Agenda 
 Review of DDBC development process and preparation of materials for exhibition
 
 DDBC is researching the raw archeological material of the Bitcoin Blockchain transaction records.
 
 status ; 
-MFTM has been installed and is running successfully at [[https://46.30.12.248:8989/mftm-frontend/]] - All the services and systems run on a sponsored server EX Networks Limited. host mftm.ddbc.io 46.30.12.248
+Our fork of MFTM aka [Messages From The Mines](https://messagesfromthemines.brangerbriz.com/ "MFTM") has now been installed and is running successfully at [[https://46.30.12.248:8989/mftm-frontend/]] - 
+
+All the services and systems run on a server sponsored by EX Networks Limited. host mftm.ddbc.io on 46.30.12.248
 
 The current purple interface will be refactored to display a set of lists presenting transaction data recovered from the live block scraping process. We will show an expanded report for each transaction listing the input and output blocks, script and OP returns.
 
