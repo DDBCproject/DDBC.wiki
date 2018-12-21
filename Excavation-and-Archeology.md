@@ -6,7 +6,7 @@ Attending ; Dermot Finn, Alexei Blinov, James Stevens.
 
 In April 2018 soon after the Collusion Commision, [Branger Briz](https://www.brangerbriz.com/ "Branger Briz") published Messages From The Mines aka [MFTM](https://messagesfromthemines.brangerbriz.com/ "MFTM") which presents text messages embedded in Bitcoin transactions. 
 
-We forked their Git repository and have have installed and activated a version on our development server which we are refactoring for DDBC use. We will list transaction messages excavated from the live Bitcoin blockchain with a report for each transaction, listing the input and output blocks, script and OP returns as they were originally encoded.
+We have now installed and activated a version on our development server which we are refactoring for DDBC use. It will list transaction messages excavated from the live Bitcoin blockchain with a report for each transaction, publishing the input and output blocks, script and OP returns as they were originally encoded.
 
  `in | out | script | op | op | op `
 
@@ -17,7 +17,9 @@ MFTM will continue to be adapted to help us a recognise and sort file headers me
 
 Some of the records in MFTM have been marked nffw - not fit for work. However we are proposing that all the material should be available for the archeology process and provide higher level toolset for classification and sorting.
 
-Block.sci has also been installed and initial test run of templates successful! The how to make the most of this tool has yet to be explored. It satisfies many issues raised by the German development group on their initial work, as also used by MFTM. Firstly it makes great use of the fantastic server resource that EX networks have made available for us to work on, reducing the time each search routine to 1/100  
+The current version of Block.sci (V 5.0) emerged about the same time and offers a huge improvement on previous methods available for us to examine blockchain records. The high technical spec required we review our plans for data processing and hosting which led us to seek and secure the fantastic server resource with [EX networks](https://www.exn.uk/) that they have made available for us to work with, reducing the time each search routine to 1/100 th.
+
+ the has also been installed and initial test run of templates successful! The how to make the most of this tool has yet to be explored. It satisfies many issues raised by the German development group on their initial work, as also used by MFTM. Firstly it makes great use of the fantastic server resource that EX networks have made available for us to work on, reducing the time each search routine to 1/100  
 
 Actions; 
 
