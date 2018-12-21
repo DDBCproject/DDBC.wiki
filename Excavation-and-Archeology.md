@@ -10,8 +10,8 @@ We forked their Git repository and have have installed and activated a version o
 
  `in | out | script | op | op | op `
 
-# #1 display the schema of the underlying database 
-# #2 display set of key data mime types | plus transaction reference
+#1 display the schema of the underlying database 
+#2 display set of key data mime types | plus transaction reference
 
 MFTM will continue to be adapted to help us a recognise and sort file headers messages to reveal media data stored in the script and OP returns. This will also help identify multi transaction messages and other patterns of utilisation not otherwise mapped so far.
 
