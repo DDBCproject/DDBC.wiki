@@ -1,12 +1,12 @@
 18 Dec 2018 Meeting at MDR [[http://maydayrooms.org]] 
 Dermot Finn, Alexei Blinov, James Stevens
 
-**Agenda 
+#Agenda 
 Review of DDBC development process and preparation of materials for exhibition
 
-DDBC is researching the raw archeological material of the Bitcoin Blockchain transaction records.
+In May 2018 soon after the Collusion Commision, Messages From The Mines aka [MFTM](https://messagesfromthemines.brangerbriz.com/ "MFTM") was published by [Branger Briz](https://www.brangerbriz.com/ "Branger Briz"). 
 
-In May 2018, MFTM aka [Messages From The Mines](https://messagesfromthemines.brangerbriz.com/ "MFTM") was published by Branger Briz. We forked their Git repository and have have installed and activated a version on our development server which we are refactoring to display a set of lists, presenting transaction messages recovered from the live block scraping process. We will publish an expanded report for each transaction listing the input and output blocks, script and OP returns as they were originally published.
+In August 2018, we forked their Git repository and have have installed and activated a version on our development server which we are refactoring for our use. We will lists transaction messages excavated from the live Bitcoin blockchain with a report for each transaction, listing the input and output blocks, script and OP returns as they were originally published.
 
  `in | out | script | op | op | op `
 
