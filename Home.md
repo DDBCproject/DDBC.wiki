@@ -2,7 +2,7 @@
 Doomsday Blockchain 
 A Collusion commission for exhibition spring 2019
 
-<your blog URL>/ghost/
+![A bowl of bananas]
 
 DDBC are researching media materials lodged in the Bitcoin Blockchain to re-present in a gallery context. 
 
