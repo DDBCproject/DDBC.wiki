@@ -1,11 +1,11 @@
 Index
 
 * Introductions
-* Proposals
-* Research and Development
+* [Proposals](https://github.com/DDBCproject/DDBC/wiki/Proposals)
+* [Research and Development](https://github.com/DDBCproject/DDBC/wiki/Research-and Development)
 * [Excavation-and-Archeology](https://github.com/DDBCproject/DDBC/wiki/Excavation-and-Archeology)
-* Commissions
+* [Commissions](https://github.com/DDBCproject/DDBC/wiki/Commisions)
 * [Sponsorships](https://github.com/DDBCproject/DDBC/wiki/Sponsorships)
-* Exhibitions
+* [Exhibitions](https://github.com/DDBCproject/DDBC/wiki/Exhibitions)
 
 Contacts
