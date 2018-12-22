@@ -7,5 +7,4 @@ Index
 * [Commissions](https://github.com/DDBCproject/DDBC/wiki/Commisions)
 * [Sponsorships](https://github.com/DDBCproject/DDBC/wiki/Sponsorships)
 * [Exhibitions](https://github.com/DDBCproject/DDBC/wiki/Exhibitions)
-
-Contacts
+* [Acknowledgements](https://github.com/DDBCproject/DDBC/wiki/Acknowledgements)
