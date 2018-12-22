@@ -1,5 +1,3 @@
-An Archaeology of Blockchain Insertions
-
 Much has been written about blockchains with many observers seeing it as a technology and go and list its affordances while many social scientists focus rather on ‘key tendencies’ of these technologies towards abstracted notions such as ‘technological commonwealth, Disintermediation and Increased user control of information’ (Manski 2017).
 
 This paper explores the blockchain as a material object and tries to engage with its specificites. The peculiar and unique quality of the blockchain is that indeed merely a historical chain of transactions of all its users. This paper thus engages with the blockchain as a kind archeology of the things that have been written into the blockchain - called insertions. 
