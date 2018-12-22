@@ -1,4 +1,4 @@
-##An Anarchaeology of Blockchain Insertions
+An Archaeology of Blockchain Insertions
 
 Much has been written about blockchains with many observers seeing it as a technology and go and list its affordances while many social scientists focus rather on ‘key tendencies’ of these technologies towards abstracted notions such as ‘technological commonwealth, Disintermediation and Increased user control of information’ (Manski 2017).
 
