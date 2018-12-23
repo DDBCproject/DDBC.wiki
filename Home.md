@@ -1,6 +1,6 @@
 [Index](https://github.com/DDBCproject/DDBC/wiki/Index "Index")
 
-A Collusion [Commission](https://github.com/DDBCproject/DDBC/wiki/Commisions) for exhibition spring 2019
+A Collusion [Commission](https://github.com/DDBCproject/DDBC/wiki/Commissions) for exhibition spring 2019
 
 DDBC are researching media materials lodged in the Bitcoin Blockchain to re-present in a gallery context. This requires some refactoring of existing code and development of techniques into a production platform to demonstrate, educate and challenge preconceptions about blockchain technologies. 
 
