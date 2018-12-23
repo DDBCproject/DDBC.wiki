@@ -30,11 +30,9 @@ Activation of public IP access to our ddbc mftm - done [[https://46.30.12.248:89
 
 During the meeting we looked over the jupyter notebook examples in Block.Sci eg. executed test processes to list all the transactions fees over 100S. Dermot will pick up on this process and create a series of test scripts to start identifying key file headers and prepare for integration of successful scripts into a simple interface prototype to sort and sample outputs. The bulk of coming work will depend on development of these new vocabularies. 
 
-We will pick up on earlier investigations of [Crypto Graffitti](https://www.cryptograffiti.info) and pick up on conversations with it's author [[https://github.com/1Hyena/cryptograffiti]] and incorporate the api to display graffitti messages alongside the MFTM and Block.Sci reports. 
+We will pick up on earlier investigations of [Crypto Graffitti](https://www.cryptograffiti.info) and pick up on conversations with it's author [[https://github.com/1Hyena/cryptograffiti]] to incorporate the api for display graffitti messages alongside the MFTM and Block.Sci reports. 
 
 Alexei will push on with this process we started that he already completed on earlier server. 
 
-Let's offer graffitti tokens to exhibition visitors so they can make a graffitti mark in the Bitcoin Cash blockchain. 
-
-
+Let's offer graffitti tokens to exhibition visitors so they can make a custom 'mark' in the Bitcoin Cash blockchain. 
 
