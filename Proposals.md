@@ -3,7 +3,7 @@ An anarchaeology of blockchain insertions
 What is a blockchain Insertion?
 Blockchain insertion is a term given to deliberately adding media content into the blockchain ledger itself. Calling it insertion is an implicit value judgement that hosting this media is extraneous while the core goal of the blockchain should be financial transaction. While in the technical community there is an argument that the founder of the blockchain Nakamoto validated the notion of embedding media content in the block by doing so himself within the genesis block leaving the message “The Times 03/Jan/2009 Chancellor on brink of second bailout for banks”. Despite this rather negative term of blockchain insertion this work uses this term as the clearest description as well as it's broad acceptance within the technical community around use of a blockchain.
 
-State of play in terms of blockchain insertion
+### State of play in terms of blockchain insertion
 
 There are many journalistic articles in newspapers and magazines talking about blockchain insertions. 
 * [[https://thenextweb.com/hardfork/2018/03/21/bitcoins-blockchain-content-land-in-jail/]]
@@ -30,7 +30,7 @@ The messages from the mines project is significant since it both tries to visual
 
 There are also some projects that try to narrate what is in there an make sense of it. One of the best ones is [Ken Sherriff](http://www.righto.com/2014/02/ascii-bernanke-wikileaks-photographs.html). It lists many of the classic insertions and explains how they worked. While out of date now what is interesting is that the comments of this page have now become a resource where people working on newer software and papers on this topic are adding their links. In this way this site is the most definitive starting point for blockchain insertion. 
 
-Interesting examples in the blockchain
+###Interesting examples in the blockchain
 
 Religious prayers in the coinbase part of the blockchain that seem to spark surprising controversy and flame wars. People talk about the prayers as graffiti or as spam but also propaganda. Elgius is a mining conglomerate that is signing each block with religious prayers. Essentially bading other people’s work and labour with catholic doctrine.
  “Your religious mumbo jumbo is just as valuable to me as Viagra ads. It is, for all intents and purposes, spam.” 
