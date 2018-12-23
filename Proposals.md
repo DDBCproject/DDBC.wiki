@@ -6,14 +6,14 @@ Blockchain insertion is a term given to deliberately adding media content into t
 State of play in terms of blockchain insertion
 
 There are many journalistic articles in newspapers and magazines talking about blockchain insertions. 
-[[https://thenextweb.com/hardfork/2018/03/21/bitcoins-blockchain-content-land-in-jail/]]
-[[https://www.theregister.co.uk/2018/03/19/ability_to_dump_illegal_content_in_bitcoins_blockchain_puts_participants_in_peril/]]
+* [[https://thenextweb.com/hardfork/2018/03/21/bitcoins-blockchain-content-land-in-jail/]]
+* [[https://www.theregister.co.uk/2018/03/19/ability_to_dump_illegal_content_in_bitcoins_blockchain_puts_participants_in_peril/]]
 The main focus in on pornographic material 
 
 Discussions in the tech community that manin started in 2011. In one an internet poster suggested child pornography is embedded in the blockchain
-[[https://bitcointalk.org/index.php?topic=11381.msg161077]]
-[[https://bitcointalk.org/index.php?topic=671894.0]]
-[https://www.reddit.com/r/Bitcoin/comments/85wkaj/can_someone_explain_the_child_abuse_imagery_found/]
+* [[https://bitcointalk.org/index.php?topic=11381.msg161077]]
+* [[https://bitcointalk.org/index.php?topic=671894.0]]
+* [[https://www.reddit.com/r/Bitcoin/comments/85wkaj/can_someone_explain_the_child_abuse_imagery_found/]]
 
 There are a variety of articles talking about blockchain as a legitimate repository medium
 [[https://www.linkedin.com/pulse/blockchain-archive-andreas-vlachos/]]
