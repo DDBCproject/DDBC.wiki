@@ -6,18 +6,18 @@ Blockchain insertion is a term given to deliberately adding media content into t
 State of play in terms of blockchain insertion
 
 There are many journalistic articles in newspapers and magazines talking about blockchain insertions. 
-[https://thenextweb.com/hardfork/2018/03/21/bitcoins-blockchain-content-land-in-jail/]
-[https://www.theregister.co.uk/2018/03/19/ability_to_dump_illegal_content_in_bitcoins_blockchain_puts_participants_in_peril/]
+[[https://thenextweb.com/hardfork/2018/03/21/bitcoins-blockchain-content-land-in-jail/]]
+[[https://www.theregister.co.uk/2018/03/19/ability_to_dump_illegal_content_in_bitcoins_blockchain_puts_participants_in_peril/]]
 The main focus in on pornographic material 
 
 Discussions in the tech community that manin started in 2011. In one an internet poster suggested child pornography is embedded in the blockchain
-[https://bitcointalk.org/index.php?topic=11381.msg161077]
-[https://bitcointalk.org/index.php?topic=671894.0]
+[[https://bitcointalk.org/index.php?topic=11381.msg161077]]
+[[https://bitcointalk.org/index.php?topic=671894.0]]
 [https://www.reddit.com/r/Bitcoin/comments/85wkaj/can_someone_explain_the_child_abuse_imagery_found/]
 
 There are a variety of articles talking about blockchain as a legitimate repository medium
-[https://www.linkedin.com/pulse/blockchain-archive-andreas-vlachos/]
-[https://hbr.org/2017/03/using-blockchain-to-keep-public-data-public]
+[[https://www.linkedin.com/pulse/blockchain-archive-andreas-vlachos/]]
+[[https://hbr.org/2017/03/using-blockchain-to-keep-public-data-public]]
 Interestingly they make many of the arguments familiar from the beginning of the internet of making data permanently accessible to the public in order to hold government accountable. It is the immutability of the blockchain that is seen as a way of surviving censorship.
 
 In the most detailed analysis Matzutt et al. suggest there are at least 1600 items 59 of which include links to unlawful images of child exploitation, politically sensitive content, or privacy violations. Two of them are backups of link lists to child pornography, containing 274 links to websites, 142 of which refer to Tor hidden services. The remaining instance is an image depicting mild nudity of a young woman. In an online forum this image is claimed to show child pornography. 
@@ -26,7 +26,7 @@ What is interesting is that it is not clear what is image was. The only one we f
 
 There are now many website and services such as [Apertus](http://apertus.io/Info.html) and [Cyptografitii](https://cryptograffiti.info)that provide tools for both inserting and looking at media in the blockchain content. 
 
-The messages from the mines project is significant since it both tries to visulise the content and add some interpretation such as “Aluminum Falcon is a reference to a Robot Chicken joke about the Millennium Falcon from Star Wars”. Most usefully the code of the software is fully open source [Brangerbriz](https://messagesfromthemines.brangerbriz.com)
+The messages from the mines project is significant since it both tries to visualise the content and add some interpretation such as “Aluminum Falcon is a reference to a Robot Chicken joke about the Millennium Falcon from Star Wars”. Most usefully the code of the software is fully open source [Brangerbriz](https://messagesfromthemines.brangerbriz.com)
 
 There are also some projects that try to narrate what is in there an make sense of it. One of the best ones is [Ken Sherriff](http://www.righto.com/2014/02/ascii-bernanke-wikileaks-photographs.html). It lists many of the classic insertions and explains how they worked. While out of date now what is interesting is that the comments of this page have now become a resource where people working on newer software and papers on this topic are adding their links. In this way this site is the most definitive starting point for blockchain insertion. 
 
@@ -37,15 +37,15 @@ Religious prayers in the coinbase part of the blockchain that seem to spark surp
 
 “the fact that it was actually started with political propaganda in the Genesys block by Satoshi himself, setting a clear and undeniable precedent.”
 “Not that our blockchain was quite virginal - but how sullied it is now!“
-https://bitcointalk.org/index.php?topic=38007
+[[https://bitcointalk.org/index.php?topic=38007]]
 
 Interesting to think what would be the RL equivalent of this?
 
 Doing a bit of research I found a story of someone showing hospital photos of injuries the poster received from police grenade shot at their arm.
-http://www.bitfossil.com/f3ebd18736daeea88c9f7b5daf0eac8d6582dc54a4e275553749363bf4fed5b8/index.htm
+[[http://www.bitfossil.com/f3ebd18736daeea88c9f7b5daf0eac8d6582dc54a4e275553749363bf4fed5b8/index.htm]]
 
 Extensive memorial 
-http://www.bitfossil.com/b4b8fe752a258f95b191b8c5426319ee0e8d41d5db53ea2ae18beed141cbb9bd/index.htm
+[[http://www.bitfossil.com/b4b8fe752a258f95b191b8c5426319ee0e8d41d5db53ea2ae18beed141cbb9bd/index.htm]]
 
 References
 
