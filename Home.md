@@ -1,4 +1,4 @@
-[DDBC](https://github.com/DDBCproject/DDBC/wiki/Doomsday-Blockchain "Doomsday Blockchain")
+[Index](https://github.com/DDBCproject/DDBC/wiki/Index "Index")
 
 A Collusion [Commission](https://github.com/DDBCproject/DDBC/wiki/Commisions) for exhibition spring 2019
 
