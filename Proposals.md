@@ -16,8 +16,8 @@ Discussions in the tech community that manin started in 2011. In one an internet
 * [[https://www.reddit.com/r/Bitcoin/comments/85wkaj/can_someone_explain_the_child_abuse_imagery_found/]]
 
 There are a variety of articles talking about blockchain as a legitimate repository medium
-[[https://www.linkedin.com/pulse/blockchain-archive-andreas-vlachos/]]
-[[https://hbr.org/2017/03/using-blockchain-to-keep-public-data-public]]
+* [[https://www.linkedin.com/pulse/blockchain-archive-andreas-vlachos/]]
+* [[https://hbr.org/2017/03/using-blockchain-to-keep-public-data-public]]
 Interestingly they make many of the arguments familiar from the beginning of the internet of making data permanently accessible to the public in order to hold government accountable. It is the immutability of the blockchain that is seen as a way of surviving censorship.
 
 In the most detailed analysis Matzutt et al. suggest there are at least 1600 items 59 of which include links to unlawful images of child exploitation, politically sensitive content, or privacy violations. Two of them are backups of link lists to child pornography, containing 274 links to websites, 142 of which refer to Tor hidden services. The remaining instance is an image depicting mild nudity of a young woman. In an online forum this image is claimed to show child pornography. 
@@ -37,7 +37,7 @@ Religious prayers in the coinbase part of the blockchain that seem to spark surp
 
 “the fact that it was actually started with political propaganda in the Genesys block by Satoshi himself, setting a clear and undeniable precedent.”
 “Not that our blockchain was quite virginal - but how sullied it is now!“
-[[https://bitcointalk.org/index.php?topic=38007]]
+* [[https://bitcointalk.org/index.php?topic=38007]]
 
 Interesting to think what would be the RL equivalent of this?
 
@@ -45,11 +45,11 @@ Doing a bit of research I found a story of someone showing hospital photos of in
 [[http://www.bitfossil.com/f3ebd18736daeea88c9f7b5daf0eac8d6582dc54a4e275553749363bf4fed5b8/index.htm]]
 
 Extensive memorial 
-[[http://www.bitfossil.com/b4b8fe752a258f95b191b8c5426319ee0e8d41d5db53ea2ae18beed141cbb9bd/index.htm]]
+* [[http://www.bitfossil.com/b4b8fe752a258f95b191b8c5426319ee0e8d41d5db53ea2ae18beed141cbb9bd/index.htm]]
 
 References
 
-Matzutt, R. et al. (2018) ‘A Quantitative Analysis of the Impact of Arbitrary Blockchain Content on Bitcoin’, in Proceedings of the 22nd International Conference on Financial Cryptography and Data Security (FC), Nieuwpoort, Curaçao. Available at: https://www.comsys.rwth-aachen.de/fileadmin/papers/2018/2018_matzutt_bitcoin-contents_preproceedings-version.pdf.
+Matzutt, R. et al. (2018) ‘A Quantitative Analysis of the Impact of Arbitrary Blockchain Content on Bitcoin’, in Proceedings of the 22nd International Conference on Financial Cryptography and Data Security (FC), Nieuwpoort, Curaçao. Available at: [[https://www.comsys.rwth-aachen.de/fileadmin/papers/2018/2018_matzutt_bitcoin-contents_preproceedings-version.pdf.]]
 
 Manski, S. (2017) ‘Building the blockchain world: Technological commonwealth or just more of the same?’, Strategic Change, 26(5), pp. 511–522. doi: 10.1002/jsc.2151.
 
