@@ -8,7 +8,7 @@ State of play in terms of blockchain insertion
 There are many journalistic articles in newspapers and magazines talking about blockchain insertions. 
 * [[https://thenextweb.com/hardfork/2018/03/21/bitcoins-blockchain-content-land-in-jail/]]
 * [[https://www.theregister.co.uk/2018/03/19/ability_to_dump_illegal_content_in_bitcoins_blockchain_puts_participants_in_peril/]]
-The main focus in on pornographic material 
+<br>The main focus in on pornographic material 
 
 Discussions in the tech community that manin started in 2011. In one an internet poster suggested child pornography is embedded in the blockchain
 * [[https://bitcointalk.org/index.php?topic=11381.msg161077]]
@@ -17,14 +17,14 @@ Discussions in the tech community that manin started in 2011. In one an internet
 
 There are a variety of articles talking about blockchain as a legitimate repository medium
 * [[https://www.linkedin.com/pulse/blockchain-archive-andreas-vlachos/]]
-* [[https://hbr.org/2017/03/using-blockchain-to-keep-public-data-public]]
+* [[https://hbr.org/2017/03/using-blockchain-to-keep-public-data-public]]<br>
 Interestingly they make many of the arguments familiar from the beginning of the internet of making data permanently accessible to the public in order to hold government accountable. It is the immutability of the blockchain that is seen as a way of surviving censorship.
 
 In the most detailed analysis Matzutt et al. suggest there are at least 1600 items 59 of which include links to unlawful images of child exploitation, politically sensitive content, or privacy violations. Two of them are backups of link lists to child pornography, containing 274 links to websites, 142 of which refer to Tor hidden services. The remaining instance is an image depicting mild nudity of a young woman. In an online forum this image is claimed to show child pornography. 
 
 What is interesting is that it is not clear what is image was. The only one we found so far is not clear that it was really nudity at all. Nevertheless the authors have produced a follow up paper (Matzutt et al. 2018) that proposes methods to try and curb what they see as illegitimate insertions.
 
-There are now many website and services such as [Apertus](http://apertus.io/Info.html) and [Cyptografitii](https://cryptograffiti.info)that provide tools for both inserting and looking at media in the blockchain content. 
+There are now many website and services such as [Apertus](http://apertus.io/Info.html) and [Cyptografitii](https://cryptograffiti.info) that provide tools for both inserting and looking at media in the blockchain content. 
 
 The messages from the mines project is significant since it both tries to visualise the content and add some interpretation such as “Aluminum Falcon is a reference to a Robot Chicken joke about the Millennium Falcon from Star Wars”. Most usefully the code of the software is fully open source [Brangerbriz](https://messagesfromthemines.brangerbriz.com)
 
