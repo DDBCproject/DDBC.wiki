@@ -30,7 +30,7 @@ The messages from the mines project is significant since it both tries to visual
 
 There are also some projects that try to narrate what is in there an make sense of it. One of the best ones is [Ken Sherriff](http://www.righto.com/2014/02/ascii-bernanke-wikileaks-photographs.html). It lists many of the classic insertions and explains how they worked. While out of date now what is interesting is that the comments of this page have now become a resource where people working on newer software and papers on this topic are adding their links. In this way this site is the most definitive starting point for blockchain insertion. 
 
-###Interesting examples in the blockchain
+### Interesting examples in the blockchain
 
 Religious prayers in the coinbase part of the blockchain that seem to spark surprising controversy and flame wars. People talk about the prayers as graffiti or as spam but also propaganda. Elgius is a mining conglomerate that is signing each block with religious prayers. Essentially bading other people’s work and labour with catholic doctrine.
  “Your religious mumbo jumbo is just as valuable to me as Viagra ads. It is, for all intents and purposes, spam.” 
