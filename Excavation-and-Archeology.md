@@ -33,7 +33,7 @@ During the meeting we looked over the jupyter notebook examples in Block.Sci eg.
 
 We will pick up on earlier investigations of [Crypto Graffitti](https://www.cryptograffiti.info) and pick up on conversations with it's author [[https://github.com/1Hyena/cryptograffiti]] to incorporate the api for display graffitti messages alongside the MFTM and Block.Sci reports. 
 
-Alexei will push on with this process we started that he already completed on earlier server. 
+Alexei will push on with this process we started that he already completed on earlier server. There is already an alternative view of the main interface page minus any graphics but which allows for examination of results of options via the js console. mftm-frontend/ddbc.html
 
 Let's offer graffitti tokens to exhibition visitors so they can make a custom 'mark' in the Bitcoin Cash blockchain. 
 
