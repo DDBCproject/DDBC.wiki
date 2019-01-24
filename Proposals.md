@@ -1,6 +1,5 @@
 An anarchaeology of blockchain insertions
 
-What is a blockchain Insertion?
 Blockchain insertion is a term given to deliberately adding media content into the blockchain ledger itself. Calling it insertion is an implicit value judgement that hosting this media is extraneous while the core goal of the blockchain should be financial transaction. While in the technical community there is an argument that the founder of the blockchain Nakamoto validated the notion of embedding media content in the block by doing so himself within the genesis block leaving the message “The Times 03/Jan/2009 Chancellor on brink of second bailout for banks”. Despite this rather negative term of blockchain insertion this work uses this term as the clearest description as well as it's broad acceptance within the technical community around use of a blockchain.
 
 ### State of play in terms of blockchain insertion
