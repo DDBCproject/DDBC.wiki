@@ -2,6 +2,8 @@ We are indebted to all at Collusion for their support and commitment to our rese
 
 Special thanks to Dermot Finn for sharing his skills, support and enthusiasm throughout the project process. We are very pleased and thankful for his well crafted and kind contributions toward the successful outcome of the work. 
 
-Thanks also to our technical supporters at 
+Thanks also to our technical sponsors at EX networks for their generous support.
+
+Messages from the Mines is not our work but that of 
 
 The value of your investment may go down as well as up
