@@ -4,6 +4,8 @@ Special thanks to Dermot Finn for sharing his skills, support and enthusiasm thr
 
 Thanks also to our technical sponsors at EX networks for their generous support.
 
-Messages from the Mines is not our work but that of 
+[Messages from the Mines](https://messagesfromthemines.brangerbriz.com/) is not our work but that of [Brander Briz](https://www.brangerbriz.com/) without which we could not have made the progress we have.
+
+Messages continue to be inserted into crypto-currencies where opportunities to advance blockchain utilisation beyond it's intended scope expand to fill the field of view.
 
 The value of your investment may go down as well as up
