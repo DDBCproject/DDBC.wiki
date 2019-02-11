@@ -1,5 +1,11 @@
-Exhibition details expected early 2019
+Collusion Commissions Exhibition 2019
+details have now been confirmed!
 
-Build and install of spaces 20 March to 2 April, Showcase private views 4th and 5th of April Open to public 5 April - 14/15th April TBC
+Build and install of 'Village' spaces begins on 20th March until 2nd April
 
-De-rig there afterwards
+Location; outdoor space in front of Cambridge Junction between hotel and commercial retail outlets.
+
+Showcase private views 4th and 5th of April 
+Open to public 5 April - 14/15th April
+
+De-rig and disassembly there afterwards ready for the next show.
