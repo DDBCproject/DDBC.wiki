@@ -1,3 +1,7 @@
-Many thanks to Dermot Finn for his support and enthusiasm during the research phase. 
+We are indebted to all at Collusion for their support and commitment to our research and experimentation and for commissioning DDBC without which, some of these ideas and applications would have remained shrouded in the artist garret and beyond their sell by date!
+
+Special thanks to Dermot Finn for sharing his skills, support and enthusiasm throughout the project process. We are very pleased and thankful for his well crafted and kind contributions toward the successful outcome of the work. 
+
+Thanks also to our technical supporters at 
 
 The value of your investment may go down as well as up
