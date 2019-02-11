@@ -1,1 +1,7 @@
 Welcome to the DDBC wiki!
+
+DDBC are researching media materials lodged in the Bitcoin Blockchain to re-present in a gallery context. This requires some refactoring of existing code and compositing of ideas and techniques into a production to demonstrate, educate and challenge some preconceptions. Our notes and developed code are available here.
+
+We have begun the process of communicating our working process and welcome your comments and contribution. Find us socialising on twitter, or contact email.
+
+Press inquiries, please contact Clare Green, Project Manager (Comms) via email: clare@collusion.org.uk or 01223 403345
