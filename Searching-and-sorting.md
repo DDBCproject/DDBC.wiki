@@ -1,4 +1,4 @@
-DDBC is taking shape.
+[DDBC](http://ddbc.io) is taking shape.
 
 Dermot Finn has taken on [Alexei Blinov's](https://en.wikipedia.org/wiki/Alexei_Blinov) development framework, shaping and sorting the recovered messages from Bitcoin's blockchain. His deep research into all aspects of blockchain evolution, insertion techniques and extraction processes has enabled DDBC to prepare for and deliver the exhibition as proposed for [Collusion](http://www.collusion.org.uk/commissions) in Cambridge.
 
