@@ -1,6 +1,6 @@
 DDBC is taking shape.
 
-Dermot Finn has taken on Alexei Blinov's development framework, shaping and sorting the recovered messages from Bitcoin's blockchain. His deep research into all aspects of blockchain evolution, insertion techniques and extraction processes has enabled DDBC to prepare for and deliver the exhibition as proposed for Collusion in Cambridge.
+Dermot Finn has taken on [Alexei Blinov's](https://en.wikipedia.org/wiki/Alexei_Blinov) development framework, shaping and sorting the recovered messages from Bitcoin's blockchain. His deep research into all aspects of blockchain evolution, insertion techniques and extraction processes has enabled DDBC to prepare for and deliver the exhibition as proposed for Collusion in Cambridge.
 
 Many thousands of messages have been recovered from the Bitcoin blockchain where they were inserted into the transaction data using a range of techniques that have been exposed and exploited by innovators and entrepreneurs from around the world. As a consequence many relate to the transactions they are included within. Others exist there for their own sake, coded in transactions made purely for this publication process.   
 
