@@ -1,4 +1,4 @@
-We are indebted to all at [Collusion](http://www.collusion.org.uk/commissions) for their support and commitment to our research and experimentation and for commissioning DDBC without which, some of these ideas and applications would have remained shrouded in history!
+We are indebted to all at [Collusion](http://www.collusion.org.uk/commissions) for their support and commitment to our research and experimentation and for commissioning DDBC without which, some of these ideas and applications would have remained shrouded by history!
 
 Special thanks to Dermot Finn for sharing his skills, support and enthusiasm throughout the project process. We are very pleased and thankful for his well crafted and kind contributions toward the successful outcome of the work. 
 
