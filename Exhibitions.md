@@ -1,4 +1,4 @@
-Collusion [Commissions] Exhibition 2019
+Collusion [Commissions](https://github.com/DDBCproject/DDBC/wiki/Commissions) Exhibition 2019
 details have now been confirmed!
 
 Build and install of 'Village' spaces begins on 20th March until 2nd April
