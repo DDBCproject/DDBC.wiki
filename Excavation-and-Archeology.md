@@ -1,11 +1,8 @@
-18 Dec 2018 Meeting at MDR [[http://maydayrooms.org]] 
-
-Attending ; Dermot Finn, Alexei Blinov, James Stevens.
-
-### Update
 In April 2018 soon after the Collusion [Commision](https://github.com/DDBCproject/DDBC/wiki/Commissions) for [DDBC](http://ddbc.io) was awarded, [Branger Briz](https://www.brangerbriz.com/ "Branger Briz") published 'Messages From The Mines' aka [MFTM](https://messagesfromthemines.brangerbriz.com/ "MFTM") which presents a searchable system of text messages embedded in Bitcoin transactions, block by block. 
 
-### Agenda - Review of DDBC research process, sorting of messages, catagorisation of media.
+### Agenda - Review of DDBC research process, sorting of messages, catagorisation of media. 18 Dec 2018 Meeting at MDR [[http://maydayrooms.org]] Attending ; Dermot Finn, Alexei Blinov, James Stevens.
+
+### Update
 
 We have now installed and activated a version on our development server which we are refactoring for DDBC use. It will list transaction messages excavated from the live Bitcoin blockchain with a report for each transaction, publishing the input and output blocks, script and OP returns as they were originally encoded.
 
@@ -20,7 +17,7 @@ Some of the records in MFTM have been marked nffw - not fit for work. However we
 
 The current version of [Block.sci (V 5.0)](https://github.com/citp/BlockSci) emerged about the same time and offers a huge improvement on previous methods available for us to examine blockchain records. The high technical spec required we review our plans for data processing and hosting which led us to seek and secure the fantastic server resource with [EX networks](https://www.exn.uk/) that they have kindly made available for us to work with, massively reducing the time overhead whilst warming their office!
 
-In September, Block.Sci was installed and initial test run of templates successfully completed! The how to make the most of this tool has yet to be explored and understood, it forms part of our work. We are tracking the authors progress whilst pushing on with our research.
+In September, Block.Sci was installed on our server and initial test run of templates successfully completed! The how to make the most of this tool has yet to be explored and understood, it forms part of our work. We are tracking the authors progress whilst pushing on with our research.
 
 Actions; 
 
@@ -35,5 +32,6 @@ We will pick up on earlier investigations of [Crypto Graffitti](https://www.cryp
 
 Alexei will push on with this process we started that he already completed on earlier server. There is already an alternative view of the main interface page minus any graphics but which allows for examination of results of options via the js console. mftm-frontend/ddbc.html
 
-Let's offer graffitti tokens to exhibition visitors so they can make a custom 'mark' in the Bitcoin Cash blockchain. 
+Let's offer graffitti tokens to exhibition visitors so they can make a custom 'mark' in the Bitcoin Cash blockchain. /
 
+Currently working toward search and sorting of the recovered messages. A [search](https://46.30.12.248:8989/datatables/) option is now available.
