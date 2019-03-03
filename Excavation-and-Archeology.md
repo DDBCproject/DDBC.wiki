@@ -1,6 +1,6 @@
 In April 2018 soon after the Collusion [Commision](https://github.com/DDBCproject/DDBC/wiki/Commissions) for [DDBC](http://ddbc.io) was awarded, [Branger Briz](https://www.brangerbriz.com/ "Branger Briz") published 'Messages From The Mines' aka [MFTM](https://messagesfromthemines.brangerbriz.com/ "MFTM") which presents a searchable system of text messages embedded in Bitcoin transactions, block by block. 
 
-## Agenda - Review of DDBC research process, sorting of messages, catagorisation of media. 18 Dec 2018 Meeting at MDR [[http://maydayrooms.org]] Attending ; Dermot Finn, Alexei Blinov, James Stevens.
+Agenda - Review of DDBC research process, sorting of messages, catagorisation of media. 18 Dec 2018 Meeting at MDR [[http://maydayrooms.org]] Attending ; Dermot Finn, Alexei Blinov, James Stevens.
 
 ### Update
 
