@@ -2,8 +2,6 @@ In April 2018 soon after the Collusion [Commision](https://github.com/DDBCprojec
 
 Agenda - Review of DDBC research process, sorting of messages, catagorisation of media. 18 Dec 2018 Meeting at MDR [[http://maydayrooms.org]] Attending ; Dermot Finn, Alexei Blinov, James Stevens.
 
-### Update
-
 We have now installed and activated a version on our development server which we are refactoring for DDBC use. It will list transaction messages excavated from the live Bitcoin blockchain with a report for each transaction, publishing the input and output blocks, script and OP returns as they were originally encoded.
 
  `in | out | script | op | op | op `
