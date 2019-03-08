@@ -2,7 +2,7 @@
 Welcome to the DDBC wiki!
 
 DDBC are researching media materials inserted in the Bitcoin Blockchain to re-present in a gallery context. 
-A Collusion Commission for exhibition spring 2019
+A [Collusion](http://collusion.org.uk) Commission for exhibition spring 2019
 
 This requires some refactoring of existing code and development of techniques into a production platform to demonstrate, educate and challenge preconceptions about blockchain technologies. Our notes and developed code are available here at Github.
 
