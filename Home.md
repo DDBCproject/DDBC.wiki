@@ -1,4 +1,4 @@
-![what the fuck](images/ddbc-book.jpg)
+![what](wiki/images/ddbc-book.jpg)
 Welcome to the DDBC wiki!
 
 DDBC are researching media materials inserted in the Bitcoin Blockchain to re-present in a gallery context. 
