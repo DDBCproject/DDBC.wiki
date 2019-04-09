@@ -30,6 +30,6 @@ We will pick up on earlier investigations of [Crypto Graffitti](https://www.cryp
 
 Alexei will push on with this process we started that he already completed on earlier server. There is already an alternative view of the main interface page minus any graphics but which allows for examination of results of options via the js console. mftm-frontend/ddbc.html
 
-Let's offer graffitti tokens to exhibition visitors so they can make a custom 'mark' in the Bitcoin Cash blockchain. /
+Let's offer graffitti tokens to exhibition visitors so they can make a custom 'mark' in the Bitcoin Cash blockchain. 
 
-Currently working toward search and sorting of the recovered messages. A [search](https://46.30.12.248:8989/datatables/) option is now available.
+Currently working toward search and sorting of the recovered messages. Full [search](https://ddbc.io/spa) and sort interface is now available.
